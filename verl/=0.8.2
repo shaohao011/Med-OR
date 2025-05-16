@@ -1,0 +1,249 @@
+Looking in indexes: http://nexus.sii.shaipower.online/repository/pypi/simple/
+Requirement already satisfied: vllm in /opt/conda/envs/verl/lib/python3.10/site-packages (0.8.5.post1)
+Requirement already satisfied: cachetools in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (5.5.2)
+Requirement already satisfied: psutil in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (7.0.0)
+Requirement already satisfied: sentencepiece in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (0.1.98)
+Requirement already satisfied: numpy in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (1.26.4)
+Requirement already satisfied: requests>=2.26.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (2.32.3)
+Requirement already satisfied: tqdm in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (4.67.1)
+Requirement already satisfied: blake3 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (1.0.4)
+Requirement already satisfied: py-cpuinfo in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (9.0.0)
+Collecting transformers>=4.51.1 (from vllm)
+  Using cached http://nexus.sii.shaipower.online/repository/pypi/packages/transformers/4.51.3/transformers-4.51.3-py3-none-any.whl (10.4 MB)
+Requirement already satisfied: huggingface-hub>=0.30.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from huggingface-hub[hf_xet]>=0.30.0->vllm) (0.30.1)
+Collecting tokenizers>=0.21.1 (from vllm)
+  Using cached http://nexus.sii.shaipower.online/repository/pypi/packages/tokenizers/0.21.1/tokenizers-0.21.1-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.0 MB)
+Requirement already satisfied: protobuf in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (4.25.7)
+Requirement already satisfied: fastapi>=0.115.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from fastapi[standard]>=0.115.0->vllm) (0.115.12)
+Requirement already satisfied: aiohttp in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (3.11.16)
+Requirement already satisfied: openai>=1.52.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (1.70.0)
+Requirement already satisfied: pydantic>=2.9 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (2.11.1)
+Requirement already satisfied: prometheus_client>=0.18.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (0.21.1)
+Requirement already satisfied: pillow in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (11.1.0)
+Requirement already satisfied: prometheus-fastapi-instrumentator>=7.0.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (7.1.0)
+Requirement already satisfied: tiktoken>=0.6.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (0.9.0)
+Requirement already satisfied: lm-format-enforcer<0.11,>=0.10.11 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (0.10.11)
+Requirement already satisfied: llguidance<0.8.0,>=0.7.9 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (0.7.19)
+Requirement already satisfied: outlines==0.1.11 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (0.1.11)
+Requirement already satisfied: lark==1.2.2 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (1.2.2)
+Requirement already satisfied: xgrammar==0.1.18 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (0.1.18)
+Requirement already satisfied: typing_extensions>=4.10 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (4.13.0)
+Requirement already satisfied: filelock>=3.16.1 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (3.18.0)
+Requirement already satisfied: partial-json-parser in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (0.2.1.1.post5)
+Requirement already satisfied: pyzmq>=25.0.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (26.3.0)
+Requirement already satisfied: msgspec in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (0.19.0)
+Requirement already satisfied: gguf>=0.13.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (0.16.2)
+Requirement already satisfied: importlib_metadata in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (8.0.0)
+Requirement already satisfied: mistral_common>=1.5.4 in /opt/conda/envs/verl/lib/python3.10/site-packages (from mistral_common[opencv]>=1.5.4->vllm) (1.5.4)
+Requirement already satisfied: opencv-python-headless>=4.11.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (4.11.0.86)
+Requirement already satisfied: pyyaml in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (6.0.2)
+Requirement already satisfied: einops in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (0.8.1)
+Requirement already satisfied: compressed-tensors==0.9.3 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (0.9.3)
+Requirement already satisfied: depyf==0.18.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (0.18.0)
+Requirement already satisfied: cloudpickle in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (3.1.1)
+Requirement already satisfied: watchfiles in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (1.0.4)
+Requirement already satisfied: python-json-logger in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (3.3.0)
+Requirement already satisfied: scipy in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (1.15.2)
+Requirement already satisfied: ninja in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (1.11.1.4)
+Requirement already satisfied: opentelemetry-sdk<1.27.0,>=1.26.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (1.26.0)
+Requirement already satisfied: opentelemetry-api<1.27.0,>=1.26.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (1.26.0)
+Requirement already satisfied: opentelemetry-exporter-otlp<1.27.0,>=1.26.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (1.26.0)
+Requirement already satisfied: opentelemetry-semantic-conventions-ai<0.5.0,>=0.4.1 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (0.4.5)
+Requirement already satisfied: numba==0.61.2 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (0.61.2)
+Requirement already satisfied: ray!=2.44.*,>=2.43.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from ray[cgraph]!=2.44.*,>=2.43.0->vllm) (2.45.0)
+Collecting torch==2.6.0 (from vllm)
+  Using cached http://nexus.sii.shaipower.online/repository/pypi/packages/torch/2.6.0/torch-2.6.0-cp310-cp310-manylinux1_x86_64.whl (766.7 MB)
+Requirement already satisfied: torchaudio==2.6.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (2.6.0)
+Collecting torchvision==0.21.0 (from vllm)
+  Using cached http://nexus.sii.shaipower.online/repository/pypi/packages/torchvision/0.21.0/torchvision-0.21.0-cp310-cp310-manylinux1_x86_64.whl (7.2 MB)
+Requirement already satisfied: xformers==0.0.29.post2 in /opt/conda/envs/verl/lib/python3.10/site-packages (from vllm) (0.0.29.post2)
+Requirement already satisfied: astor in /opt/conda/envs/verl/lib/python3.10/site-packages (from depyf==0.18.0->vllm) (0.8.1)
+Requirement already satisfied: dill in /opt/conda/envs/verl/lib/python3.10/site-packages (from depyf==0.18.0->vllm) (0.3.8)
+Requirement already satisfied: llvmlite<0.45,>=0.44.0dev0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from numba==0.61.2->vllm) (0.44.0)
+Requirement already satisfied: interegular in /opt/conda/envs/verl/lib/python3.10/site-packages (from outlines==0.1.11->vllm) (0.3.3)
+Requirement already satisfied: jinja2 in /opt/conda/envs/verl/lib/python3.10/site-packages (from outlines==0.1.11->vllm) (3.1.6)
+Requirement already satisfied: nest_asyncio in /opt/conda/envs/verl/lib/python3.10/site-packages (from outlines==0.1.11->vllm) (1.6.0)
+Requirement already satisfied: diskcache in /opt/conda/envs/verl/lib/python3.10/site-packages (from outlines==0.1.11->vllm) (5.6.3)
+Requirement already satisfied: referencing in /opt/conda/envs/verl/lib/python3.10/site-packages (from outlines==0.1.11->vllm) (0.36.2)
+Requirement already satisfied: jsonschema in /opt/conda/envs/verl/lib/python3.10/site-packages (from outlines==0.1.11->vllm) (4.23.0)
+Requirement already satisfied: pycountry in /opt/conda/envs/verl/lib/python3.10/site-packages (from outlines==0.1.11->vllm) (24.6.1)
+Requirement already satisfied: airportsdata in /opt/conda/envs/verl/lib/python3.10/site-packages (from outlines==0.1.11->vllm) (20250224)
+Requirement already satisfied: outlines_core==0.1.26 in /opt/conda/envs/verl/lib/python3.10/site-packages (from outlines==0.1.11->vllm) (0.1.26)
+Requirement already satisfied: networkx in /opt/conda/envs/verl/lib/python3.10/site-packages (from torch==2.6.0->vllm) (3.4.2)
+Requirement already satisfied: fsspec in /opt/conda/envs/verl/lib/python3.10/site-packages (from torch==2.6.0->vllm) (2024.9.0)
+Collecting nvidia-cuda-nvrtc-cu12==12.4.127 (from torch==2.6.0->vllm)
+  Using cached http://nexus.sii.shaipower.online/repository/pypi/packages/nvidia-cuda-nvrtc-cu12/12.4.127/nvidia_cuda_nvrtc_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl (24.6 MB)
+Collecting nvidia-cuda-runtime-cu12==12.4.127 (from torch==2.6.0->vllm)
+  Using cached http://nexus.sii.shaipower.online/repository/pypi/packages/nvidia-cuda-runtime-cu12/12.4.127/nvidia_cuda_runtime_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl (883 kB)
+Collecting nvidia-cuda-cupti-cu12==12.4.127 (from torch==2.6.0->vllm)
+  Using cached http://nexus.sii.shaipower.online/repository/pypi/packages/nvidia-cuda-cupti-cu12/12.4.127/nvidia_cuda_cupti_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl (13.8 MB)
+Collecting nvidia-cudnn-cu12==9.1.0.70 (from torch==2.6.0->vllm)
+  Using cached http://nexus.sii.shaipower.online/repository/pypi/packages/nvidia-cudnn-cu12/9.1.0.70/nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl (664.8 MB)
+Collecting nvidia-cublas-cu12==12.4.5.8 (from torch==2.6.0->vllm)
+  Using cached http://nexus.sii.shaipower.online/repository/pypi/packages/nvidia-cublas-cu12/12.4.5.8/nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl (363.4 MB)
+Collecting nvidia-cufft-cu12==11.2.1.3 (from torch==2.6.0->vllm)
+  Using cached http://nexus.sii.shaipower.online/repository/pypi/packages/nvidia-cufft-cu12/11.2.1.3/nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl (211.5 MB)
+Collecting nvidia-curand-cu12==10.3.5.147 (from torch==2.6.0->vllm)
+  Using cached http://nexus.sii.shaipower.online/repository/pypi/packages/nvidia-curand-cu12/10.3.5.147/nvidia_curand_cu12-10.3.5.147-py3-none-manylinux2014_x86_64.whl (56.3 MB)
+Collecting nvidia-cusolver-cu12==11.6.1.9 (from torch==2.6.0->vllm)
+  Using cached http://nexus.sii.shaipower.online/repository/pypi/packages/nvidia-cusolver-cu12/11.6.1.9/nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl (127.9 MB)
+Collecting nvidia-cusparse-cu12==12.3.1.170 (from torch==2.6.0->vllm)
+  Using cached http://nexus.sii.shaipower.online/repository/pypi/packages/nvidia-cusparse-cu12/12.3.1.170/nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl (207.5 MB)
+Collecting nvidia-cusparselt-cu12==0.6.2 (from torch==2.6.0->vllm)
+  Using cached http://nexus.sii.shaipower.online/repository/pypi/packages/nvidia-cusparselt-cu12/0.6.2/nvidia_cusparselt_cu12-0.6.2-py3-none-manylinux2014_x86_64.whl (150.1 MB)
+Collecting nvidia-nccl-cu12==2.21.5 (from torch==2.6.0->vllm)
+  Using cached http://nexus.sii.shaipower.online/repository/pypi/packages/nvidia-nccl-cu12/2.21.5/nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl (188.7 MB)
+Collecting nvidia-nvtx-cu12==12.4.127 (from torch==2.6.0->vllm)
+  Using cached http://nexus.sii.shaipower.online/repository/pypi/packages/nvidia-nvtx-cu12/12.4.127/nvidia_nvtx_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl (99 kB)
+Collecting nvidia-nvjitlink-cu12==12.4.127 (from torch==2.6.0->vllm)
+  Using cached http://nexus.sii.shaipower.online/repository/pypi/packages/nvidia-nvjitlink-cu12/12.4.127/nvidia_nvjitlink_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl (21.1 MB)
+Collecting triton==3.2.0 (from torch==2.6.0->vllm)
+  Using cached http://nexus.sii.shaipower.online/repository/pypi/packages/triton/3.2.0/triton-3.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (253.1 MB)
+Collecting sympy==1.13.1 (from torch==2.6.0->vllm)
+  Using cached http://nexus.sii.shaipower.online/repository/pypi/packages/sympy/1.13.1/sympy-1.13.1-py3-none-any.whl (6.2 MB)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from sympy==1.13.1->torch==2.6.0->vllm) (1.3.0)
+Requirement already satisfied: starlette<0.47.0,>=0.40.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from fastapi>=0.115.0->fastapi[standard]>=0.115.0->vllm) (0.46.1)
+Requirement already satisfied: fastapi-cli>=0.0.5 in /opt/conda/envs/verl/lib/python3.10/site-packages (from fastapi-cli[standard]>=0.0.5; extra == "standard"->fastapi[standard]>=0.115.0->vllm) (0.0.7)
+Requirement already satisfied: httpx>=0.23.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from fastapi[standard]>=0.115.0->vllm) (0.28.1)
+Requirement already satisfied: python-multipart>=0.0.18 in /opt/conda/envs/verl/lib/python3.10/site-packages (from fastapi[standard]>=0.115.0->vllm) (0.0.20)
+Requirement already satisfied: email-validator>=2.0.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from fastapi[standard]>=0.115.0->vllm) (2.2.0)
+Requirement already satisfied: uvicorn>=0.12.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from uvicorn[standard]>=0.12.0; extra == "standard"->fastapi[standard]>=0.115.0->vllm) (0.34.0)
+Requirement already satisfied: packaging>=20.9 in /opt/conda/envs/verl/lib/python3.10/site-packages (from huggingface-hub>=0.30.0->huggingface-hub[hf_xet]>=0.30.0->vllm) (24.2)
+Requirement already satisfied: hf-xet>=0.1.4 in /opt/conda/envs/verl/lib/python3.10/site-packages (from huggingface-hub[hf_xet]>=0.30.0->vllm) (1.1.0)
+Collecting sentencepiece (from vllm)
+  Using cached http://nexus.sii.shaipower.online/repository/pypi/packages/sentencepiece/0.2.0/sentencepiece-0.2.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.3 MB)
+Requirement already satisfied: anyio<5,>=3.5.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from openai>=1.52.0->vllm) (4.9.0)
+Requirement already satisfied: distro<2,>=1.7.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from openai>=1.52.0->vllm) (1.9.0)
+Requirement already satisfied: jiter<1,>=0.4.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from openai>=1.52.0->vllm) (0.9.0)
+Requirement already satisfied: sniffio in /opt/conda/envs/verl/lib/python3.10/site-packages (from openai>=1.52.0->vllm) (1.3.1)
+Requirement already satisfied: deprecated>=1.2.6 in /opt/conda/envs/verl/lib/python3.10/site-packages (from opentelemetry-api<1.27.0,>=1.26.0->vllm) (1.2.18)
+Requirement already satisfied: zipp>=0.5 in /opt/conda/envs/verl/lib/python3.10/site-packages (from importlib_metadata->vllm) (3.21.0)
+Requirement already satisfied: opentelemetry-exporter-otlp-proto-grpc==1.26.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from opentelemetry-exporter-otlp<1.27.0,>=1.26.0->vllm) (1.26.0)
+Requirement already satisfied: opentelemetry-exporter-otlp-proto-http==1.26.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from opentelemetry-exporter-otlp<1.27.0,>=1.26.0->vllm) (1.26.0)
+Requirement already satisfied: googleapis-common-protos~=1.52 in /opt/conda/envs/verl/lib/python3.10/site-packages (from opentelemetry-exporter-otlp-proto-grpc==1.26.0->opentelemetry-exporter-otlp<1.27.0,>=1.26.0->vllm) (1.69.2)
+Requirement already satisfied: grpcio<2.0.0,>=1.0.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from opentelemetry-exporter-otlp-proto-grpc==1.26.0->opentelemetry-exporter-otlp<1.27.0,>=1.26.0->vllm) (1.71.0)
+Requirement already satisfied: opentelemetry-exporter-otlp-proto-common==1.26.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from opentelemetry-exporter-otlp-proto-grpc==1.26.0->opentelemetry-exporter-otlp<1.27.0,>=1.26.0->vllm) (1.26.0)
+Requirement already satisfied: opentelemetry-proto==1.26.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from opentelemetry-exporter-otlp-proto-grpc==1.26.0->opentelemetry-exporter-otlp<1.27.0,>=1.26.0->vllm) (1.26.0)
+Requirement already satisfied: opentelemetry-semantic-conventions==0.47b0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from opentelemetry-sdk<1.27.0,>=1.26.0->vllm) (0.47b0)
+Requirement already satisfied: annotated-types>=0.6.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from pydantic>=2.9->vllm) (0.7.0)
+Requirement already satisfied: pydantic-core==2.33.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from pydantic>=2.9->vllm) (2.33.0)
+Requirement already satisfied: typing-inspection>=0.4.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from pydantic>=2.9->vllm) (0.4.0)
+Requirement already satisfied: click>=7.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from ray!=2.44.*,>=2.43.0->ray[cgraph]!=2.44.*,>=2.43.0->vllm) (8.1.8)
+Requirement already satisfied: msgpack<2.0.0,>=1.0.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from ray!=2.44.*,>=2.43.0->ray[cgraph]!=2.44.*,>=2.43.0->vllm) (1.1.0)
+Requirement already satisfied: cupy-cuda12x in /opt/conda/envs/verl/lib/python3.10/site-packages (from ray[cgraph]!=2.44.*,>=2.43.0->vllm) (13.4.1)
+Requirement already satisfied: charset-normalizer<4,>=2 in /opt/conda/envs/verl/lib/python3.10/site-packages (from requests>=2.26.0->vllm) (3.4.1)
+Requirement already satisfied: idna<4,>=2.5 in /opt/conda/envs/verl/lib/python3.10/site-packages (from requests>=2.26.0->vllm) (3.10)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /opt/conda/envs/verl/lib/python3.10/site-packages (from requests>=2.26.0->vllm) (2.3.0)
+Requirement already satisfied: certifi>=2017.4.17 in /opt/conda/envs/verl/lib/python3.10/site-packages (from requests>=2.26.0->vllm) (2025.1.31)
+Requirement already satisfied: regex>=2022.1.18 in /opt/conda/envs/verl/lib/python3.10/site-packages (from tiktoken>=0.6.0->vllm) (2024.11.6)
+Requirement already satisfied: safetensors>=0.4.3 in /opt/conda/envs/verl/lib/python3.10/site-packages (from transformers>=4.51.1->vllm) (0.5.3)
+Requirement already satisfied: aiohappyeyeballs>=2.3.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from aiohttp->vllm) (2.6.1)
+Requirement already satisfied: aiosignal>=1.1.2 in /opt/conda/envs/verl/lib/python3.10/site-packages (from aiohttp->vllm) (1.3.2)
+Requirement already satisfied: async-timeout<6.0,>=4.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from aiohttp->vllm) (5.0.1)
+Requirement already satisfied: attrs>=17.3.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from aiohttp->vllm) (25.3.0)
+Requirement already satisfied: frozenlist>=1.1.1 in /opt/conda/envs/verl/lib/python3.10/site-packages (from aiohttp->vllm) (1.5.0)
+Requirement already satisfied: multidict<7.0,>=4.5 in /opt/conda/envs/verl/lib/python3.10/site-packages (from aiohttp->vllm) (6.2.0)
+Requirement already satisfied: propcache>=0.2.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from aiohttp->vllm) (0.3.1)
+Requirement already satisfied: yarl<2.0,>=1.17.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from aiohttp->vllm) (1.18.3)
+Requirement already satisfied: exceptiongroup>=1.0.2 in /opt/conda/envs/verl/lib/python3.10/site-packages (from anyio<5,>=3.5.0->openai>=1.52.0->vllm) (1.2.2)
+Requirement already satisfied: wrapt<2,>=1.10 in /opt/conda/envs/verl/lib/python3.10/site-packages (from deprecated>=1.2.6->opentelemetry-api<1.27.0,>=1.26.0->vllm) (1.17.2)
+Requirement already satisfied: dnspython>=2.0.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from email-validator>=2.0.0->fastapi[standard]>=0.115.0->vllm) (2.7.0)
+Requirement already satisfied: typer>=0.12.3 in /opt/conda/envs/verl/lib/python3.10/site-packages (from fastapi-cli>=0.0.5->fastapi-cli[standard]>=0.0.5; extra == "standard"->fastapi[standard]>=0.115.0->vllm) (0.15.3)
+Requirement already satisfied: rich-toolkit>=0.11.1 in /opt/conda/envs/verl/lib/python3.10/site-packages (from fastapi-cli>=0.0.5->fastapi-cli[standard]>=0.0.5; extra == "standard"->fastapi[standard]>=0.115.0->vllm) (0.14.4)
+Requirement already satisfied: httpcore==1.* in /opt/conda/envs/verl/lib/python3.10/site-packages (from httpx>=0.23.0->fastapi[standard]>=0.115.0->vllm) (1.0.7)
+Requirement already satisfied: h11<0.15,>=0.13 in /opt/conda/envs/verl/lib/python3.10/site-packages (from httpcore==1.*->httpx>=0.23.0->fastapi[standard]>=0.115.0->vllm) (0.14.0)
+Requirement already satisfied: MarkupSafe>=2.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from jinja2->outlines==0.1.11->vllm) (2.1.5)
+Requirement already satisfied: jsonschema-specifications>=2023.03.6 in /opt/conda/envs/verl/lib/python3.10/site-packages (from jsonschema->outlines==0.1.11->vllm) (2024.10.1)
+Requirement already satisfied: rpds-py>=0.7.1 in /opt/conda/envs/verl/lib/python3.10/site-packages (from jsonschema->outlines==0.1.11->vllm) (0.24.0)
+Requirement already satisfied: httptools>=0.6.3 in /opt/conda/envs/verl/lib/python3.10/site-packages (from uvicorn[standard]>=0.12.0; extra == "standard"->fastapi[standard]>=0.115.0->vllm) (0.6.4)
+Requirement already satisfied: python-dotenv>=0.13 in /opt/conda/envs/verl/lib/python3.10/site-packages (from uvicorn[standard]>=0.12.0; extra == "standard"->fastapi[standard]>=0.115.0->vllm) (1.1.0)
+Requirement already satisfied: uvloop!=0.15.0,!=0.15.1,>=0.14.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from uvicorn[standard]>=0.12.0; extra == "standard"->fastapi[standard]>=0.115.0->vllm) (0.21.0)
+Requirement already satisfied: websockets>=10.4 in /opt/conda/envs/verl/lib/python3.10/site-packages (from uvicorn[standard]>=0.12.0; extra == "standard"->fastapi[standard]>=0.115.0->vllm) (15.0.1)
+Requirement already satisfied: fastrlock>=0.5 in /opt/conda/envs/verl/lib/python3.10/site-packages (from cupy-cuda12x->ray[cgraph]!=2.44.*,>=2.43.0->vllm) (0.8.3)
+Requirement already satisfied: rich>=13.7.1 in /opt/conda/envs/verl/lib/python3.10/site-packages (from rich-toolkit>=0.11.1->fastapi-cli>=0.0.5->fastapi-cli[standard]>=0.0.5; extra == "standard"->fastapi[standard]>=0.115.0->vllm) (14.0.0)
+Requirement already satisfied: shellingham>=1.3.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from typer>=0.12.3->fastapi-cli>=0.0.5->fastapi-cli[standard]>=0.0.5; extra == "standard"->fastapi[standard]>=0.115.0->vllm) (1.5.4)
+Requirement already satisfied: markdown-it-py>=2.2.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from rich>=13.7.1->rich-toolkit>=0.11.1->fastapi-cli>=0.0.5->fastapi-cli[standard]>=0.0.5; extra == "standard"->fastapi[standard]>=0.115.0->vllm) (3.0.0)
+Requirement already satisfied: pygments<3.0.0,>=2.13.0 in /opt/conda/envs/verl/lib/python3.10/site-packages (from rich>=13.7.1->rich-toolkit>=0.11.1->fastapi-cli>=0.0.5->fastapi-cli[standard]>=0.0.5; extra == "standard"->fastapi[standard]>=0.115.0->vllm) (2.19.1)
+Requirement already satisfied: mdurl~=0.1 in /opt/conda/envs/verl/lib/python3.10/site-packages (from markdown-it-py>=2.2.0->rich>=13.7.1->rich-toolkit>=0.11.1->fastapi-cli>=0.0.5->fastapi-cli[standard]>=0.0.5; extra == "standard"->fastapi[standard]>=0.115.0->vllm) (0.1.2)
+Installing collected packages: triton, sentencepiece, nvidia-cusparselt-cu12, sympy, nvidia-nvtx-cu12, nvidia-nvjitlink-cu12, nvidia-nccl-cu12, nvidia-curand-cu12, nvidia-cufft-cu12, nvidia-cuda-runtime-cu12, nvidia-cuda-nvrtc-cu12, nvidia-cuda-cupti-cu12, nvidia-cublas-cu12, nvidia-cusparse-cu12, nvidia-cudnn-cu12, tokenizers, nvidia-cusolver-cu12, transformers, torch, torchvision
+  Attempting uninstall: triton
+    Found existing installation: triton 3.3.0
+    Uninstalling triton-3.3.0:
+      Successfully uninstalled triton-3.3.0
+  Attempting uninstall: sentencepiece
+    Found existing installation: sentencepiece 0.1.98
+    Uninstalling sentencepiece-0.1.98:
+      Successfully uninstalled sentencepiece-0.1.98
+  Attempting uninstall: nvidia-cusparselt-cu12
+    Found existing installation: nvidia-cusparselt-cu12 0.6.3
+    Uninstalling nvidia-cusparselt-cu12-0.6.3:
+      Successfully uninstalled nvidia-cusparselt-cu12-0.6.3
+  Attempting uninstall: sympy
+    Found existing installation: sympy 1.14.0
+    Uninstalling sympy-1.14.0:
+      Successfully uninstalled sympy-1.14.0
+  Attempting uninstall: nvidia-nvtx-cu12
+    Found existing installation: nvidia-nvtx-cu12 12.6.77
+    Uninstalling nvidia-nvtx-cu12-12.6.77:
+      Successfully uninstalled nvidia-nvtx-cu12-12.6.77
+  Attempting uninstall: nvidia-nvjitlink-cu12
+    Found existing installation: nvidia-nvjitlink-cu12 12.6.85
+    Uninstalling nvidia-nvjitlink-cu12-12.6.85:
+      Successfully uninstalled nvidia-nvjitlink-cu12-12.6.85
+  Attempting uninstall: nvidia-nccl-cu12
+    Found existing installation: nvidia-nccl-cu12 2.26.2
+    Uninstalling nvidia-nccl-cu12-2.26.2:
+      Successfully uninstalled nvidia-nccl-cu12-2.26.2
+  Attempting uninstall: nvidia-curand-cu12
+    Found existing installation: nvidia-curand-cu12 10.3.7.77
+    Uninstalling nvidia-curand-cu12-10.3.7.77:
+      Successfully uninstalled nvidia-curand-cu12-10.3.7.77
+  Attempting uninstall: nvidia-cufft-cu12
+    Found existing installation: nvidia-cufft-cu12 11.3.0.4
+    Uninstalling nvidia-cufft-cu12-11.3.0.4:
+      Successfully uninstalled nvidia-cufft-cu12-11.3.0.4
+  Attempting uninstall: nvidia-cuda-runtime-cu12
+    Found existing installation: nvidia-cuda-runtime-cu12 12.6.77
+    Uninstalling nvidia-cuda-runtime-cu12-12.6.77:
+      Successfully uninstalled nvidia-cuda-runtime-cu12-12.6.77
+  Attempting uninstall: nvidia-cuda-nvrtc-cu12
+    Found existing installation: nvidia-cuda-nvrtc-cu12 12.6.77
+    Uninstalling nvidia-cuda-nvrtc-cu12-12.6.77:
+      Successfully uninstalled nvidia-cuda-nvrtc-cu12-12.6.77
+  Attempting uninstall: nvidia-cuda-cupti-cu12
+    Found existing installation: nvidia-cuda-cupti-cu12 12.6.80
+    Uninstalling nvidia-cuda-cupti-cu12-12.6.80:
+      Successfully uninstalled nvidia-cuda-cupti-cu12-12.6.80
+  Attempting uninstall: nvidia-cublas-cu12
+    Found existing installation: nvidia-cublas-cu12 12.6.4.1
+    Uninstalling nvidia-cublas-cu12-12.6.4.1:
+      Successfully uninstalled nvidia-cublas-cu12-12.6.4.1
+  Attempting uninstall: nvidia-cusparse-cu12
+    Found existing installation: nvidia-cusparse-cu12 12.5.4.2
+    Uninstalling nvidia-cusparse-cu12-12.5.4.2:
+      Successfully uninstalled nvidia-cusparse-cu12-12.5.4.2
+  Attempting uninstall: nvidia-cudnn-cu12
+    Found existing installation: nvidia-cudnn-cu12 9.5.1.17
+    Uninstalling nvidia-cudnn-cu12-9.5.1.17:
+      Successfully uninstalled nvidia-cudnn-cu12-9.5.1.17
+  Attempting uninstall: tokenizers
+    Found existing installation: tokenizers 0.21.0
+    Uninstalling tokenizers-0.21.0:
+      Successfully uninstalled tokenizers-0.21.0
+  Attempting uninstall: nvidia-cusolver-cu12
+    Found existing installation: nvidia-cusolver-cu12 11.7.1.2
+    Uninstalling nvidia-cusolver-cu12-11.7.1.2:
+      Successfully uninstalled nvidia-cusolver-cu12-11.7.1.2
+  Attempting uninstall: transformers
+    Found existing installation: transformers 4.49.0
+    Uninstalling transformers-4.49.0:
+      Successfully uninstalled transformers-4.49.0
+  Attempting uninstall: torch
+    Found existing installation: torch 2.7.0
+    Uninstalling torch-2.7.0:
+      Successfully uninstalled torch-2.7.0
+  Attempting uninstall: torchvision
+    Found existing installation: torchvision 0.15.2
+    Uninstalling torchvision-0.15.2:
+      Successfully uninstalled torchvision-0.15.2
+Successfully installed nvidia-cublas-cu12-12.4.5.8 nvidia-cuda-cupti-cu12-12.4.127 nvidia-cuda-nvrtc-cu12-12.4.127 nvidia-cuda-runtime-cu12-12.4.127 nvidia-cudnn-cu12-9.1.0.70 nvidia-cufft-cu12-11.2.1.3 nvidia-curand-cu12-10.3.5.147 nvidia-cusolver-cu12-11.6.1.9 nvidia-cusparse-cu12-12.3.1.170 nvidia-cusparselt-cu12-0.6.2 nvidia-nccl-cu12-2.21.5 nvidia-nvjitlink-cu12-12.4.127 nvidia-nvtx-cu12-12.4.127 sentencepiece-0.2.0 sympy-1.13.1 tokenizers-0.21.1 torch-2.6.0 torchvision-0.21.0 transformers-4.51.3 triton-3.2.0
