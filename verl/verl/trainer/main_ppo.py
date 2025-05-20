@@ -67,20 +67,12 @@ def main(config):
 
 
 def run_ppo(config) -> None:
-    # TODO(linjunrong.ocss884): this ENV is left for resolving SGLang conflict with ray devices
-    # isolation, will solve in the future
     os.environ["ENSURE_CUDA_VISIBLE_DEVICES"] = os.environ.get("CUDA_VISIBLE_DEVICES", "")
     if not ray.is_initialized():
-        # this is for local ray cluster
-        # ray.init(
-        #     runtime_env={"env_vars": {"TOKENIZERS_PARALLELISM": "true", "NCCL_DEBUG": "WARN", "VLLM_LOGGING_LEVEL": "WARN"}},
-        #     num_cpus=config.ray_init.num_cpus,
-        # )
-        # HACK for sii cluster
         gpu_num  = torch.cuda.device_count()
         print("[INFO] Forcing Ray into local mode...,num_gpus: ",gpu_num)
         ray.init(
-            address=None,  # 👈 本地模式
+            address=None,  
             include_dashboard=False,
             ignore_reinit_error=True,
             runtime_env={"env_vars": {
@@ -90,22 +82,6 @@ def run_ppo(config) -> None:
             }},
             num_cpus=config.get("ray_init", {}).get("num_cpus", gpu_num),
         )
-    # if not ray.is_initialized():
-    #     # 从环境变量里读 RAY_ADDRESS（或直接写成 "auto" / "127.0.0.1:3345"）
-    #     ray_address = os.environ.get("RAY_ADDRESS", "auto")
-    #     print(f"[INFO] Connecting to Ray at {ray_address}")
-    #     ray.init(
-    #         address=ray_address,
-    #         ignore_reinit_error=True,
-    #         runtime_env={
-    #             "env_vars": {
-    #                 "TOKENIZERS_PARALLELISM": "true",
-    #                 "NCCL_DEBUG": "WARN",
-    #                 "VLLM_LOGGING_LEVEL": "WARN",
-    #             }
-    #         },
-    #         # 注意：这里不再指定 num_cpus（集群已经启动时就已分配好）
-    #     )
 
     runner = TaskRunner.remote()
     ray.get(runner.run.remote(config))
@@ -204,7 +180,6 @@ class TaskRunner:
             reward_fn = load_reward_manager(config, tokenizer, num_examine=1, **config.reward_model.get("reward_kwargs", {}))
             val_reward_fn = load_reward_manager(config, tokenizer, num_examine=1)
         
-        ## 所有Actor的资源池子以及actor的maapping 
         resource_pool_manager = ResourcePoolManager(resource_pool_spec=resource_pool_spec, mapping=mapping)
         
         # device = "cuda" if torch.cuda.is_available() else "cpu"

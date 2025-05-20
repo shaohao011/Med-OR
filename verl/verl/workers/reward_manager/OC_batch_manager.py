@@ -28,11 +28,9 @@ class OCBatchRewardManager:
         self.compute_score = compute_score or batch_compute_score
         self.reward_fn_key = reward_fn_key
         self.reward_kwargs = reward_kwargs
-        # _bert_path = "/inspire/ssd/ws-f4d69b29-e0a5-44e6-bd92-acf4de9990f0/public-project/public/ruishaohao/private/R1-repos/Visual-RFT/llms/bert_series/deberta-large-mnli"
-        # _baseline_path="/inspire/ssd/ws-f4d69b29-e0a5-44e6-bd92-acf4de9990f0/public-project/public/ruishaohao/private/R1-repos/Visual-RFT/llms/bert_series/baselines_tsv/deberta-large-mnli.tsv"
         
-        _bert_path="/inspire/ssd/ws-f4d69b29-e0a5-44e6-bd92-acf4de9990f0/public-project/public/ruishaohao/llms/bert_series/bert-base-uncased"
-        _baseline_path="/inspire/ssd/ws-f4d69b29-e0a5-44e6-bd92-acf4de9990f0/public-project/public/ruishaohao/private/R1-repos/verl/llms/bert_series/bert-base-uncased.tsv"
+        _bert_path="../llms/bert_series/bert-base-uncased"
+        _baseline_path="../llms/bert_series/bert-base-uncased.tsv"
         self.bert_model = BERTScorer(
             model_type=_bert_path,
             lang="en",

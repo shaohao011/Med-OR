@@ -1304,12 +1304,10 @@ class CustomRewardWorker(Worker):
         self.reward_kwargs = reward_kwargs
 
         # paths for BERTScorer
-        self._bert_path="/inspire/ssd/ws-f4d69b29-e0a5-44e6-bd92-acf4de9990f0/public-project/public/ruishaohao/llms/bert_series/bert-base-uncased"
-        self._baseline_path="/inspire/ssd/ws-f4d69b29-e0a5-44e6-bd92-acf4de9990f0/public-project/public/ruishaohao/private/R1-repos/verl/llms/bert_series/bert-base-uncased.tsv"
-        # self._bert_path = "/inspire/ssd/ws-f4d69b29-e0a5-44e6-bd92-acf4de9990f0/public-project/public/ruishaohao/private/R1-repos/Visual-RFT/llms/bert_series/deberta-large-mnli"
-        # self._baseline_path="/inspire/ssd/ws-f4d69b29-e0a5-44e6-bd92-acf4de9990f0/public-project/public/ruishaohao/private/R1-repos/Visual-RFT/llms/bert_series/baselines_tsv/deberta-large-mnli.tsv"
+        self._bert_path="../llms/bert_series/bert-base-uncased"
+        self._baseline_path="../llms/bert_series/bert-base-uncased.tsv"
     
-    @register(dispatch_mode=Dispatch.ONE_TO_ALL) ## 每个进程都进行创建
+    @register(dispatch_mode=Dispatch.ONE_TO_ALL) 
     def init_model(self):
         # This is used to import external_lib into the huggingface systems
         self.bert_model = BERTScorer(
