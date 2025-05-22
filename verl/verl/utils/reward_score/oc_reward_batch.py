@@ -3,7 +3,6 @@ import torch
 import re
 from rouge_score import rouge_scorer
 import nltk
-nltk.data.path.append('/inspire/ssd/ws-f4d69b29-e0a5-44e6-bd92-acf4de9990f0/public-project/public/ruishaohao/private/R1-repos/verl/nltk_data/')  # 替换为你的实际路径
 
 from nltk.translate.bleu_score import sentence_bleu
 from nltk.translate.bleu_score import corpus_bleu
