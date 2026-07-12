@@ -2,6 +2,8 @@
 
 This repository provides the official implementation of **MedCCO**.
 
+Paper: [arXiv](https://arxiv.org/abs/2505.19213)
+
 ---
 
 ## 🔧 Installation
@@ -63,10 +65,23 @@ cd inference
 python eval_vllm_verl_models.py
 ```
 ## Our Models
-Due to anonymity requirements during review, the model checkpoint link is currently left blank. If requested by reviewers, we will provide access to the weights.
+Model checkpoints will be released separately.
 - [MedCCO-7B](#)
 - [MedCCO-3B](#)
 
 ## Our Datasets
-Due to anonymity requirements during review, the dataset link is currently left blank. If requested by reviewers, we will provide access to the datasets.
+Datasets and preprocessing artifacts will be released separately.
 - [MedCCO-TrainingDatasets](#)
+
+## Citation
+
+If you find **MedCCO** useful for your research, please cite our paper:
+
+```bibtex
+@article{rui2025improving,
+  title={Improving medical reasoning with curriculum-aware reinforcement learning},
+  author={Rui, Shaohao and Chen, Kaitao and Ma, Weijie and Wang, Xiaosong},
+  journal={arXiv preprint arXiv:2505.19213},
+  year={2025}
+}
+```
