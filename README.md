@@ -78,10 +78,11 @@ Datasets and preprocessing artifacts will be released separately.
 If you find **MedCCO** useful for your research, please cite our paper:
 
 ```bibtex
-@article{rui2025improving,
-  title={Improving medical reasoning with curriculum-aware reinforcement learning},
+@inproceedings{rui2026med,
+  title={{Med-OR}: Curriculum Reinforcement Learning for Open-Ended Medical Visual Reasoning},
   author={Rui, Shaohao and Chen, Kaitao and Ma, Weijie and Wang, Xiaosong},
-  journal={arXiv preprint arXiv:2505.19213},
-  year={2025}
+  booktitle={Proceedings of the 34th ACM International Conference on Multimedia},
+  pages={8499--8508},
+  year={2026}
 }
 ```
