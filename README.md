@@ -1,8 +1,13 @@
-# MedCCO
+<h1 align="center">Med-OR</h1>
+<p align="center">Curriculum Reinforcement Learning for Open-Ended Medical Visual Reasoning<br>Official implementation · ACM MM 2026</p>
 
 This repository provides the official implementation of **MedCCO**.
 
 Paper: [arXiv](https://arxiv.org/abs/2505.19213)
+
+[Installation](#-installation) · [Datasets](#-datasets) · [Preprocessing](#-dataset-preprocessing) · [Training](#grpo-training-pipeline) · [Inference](#inference) · [Models](#our-models) · [Citation](#citation)
+
+**Workflow:** Install → prepare and refine the datasets → train on close- and open-ended QA → deploy with vLLM and evaluate.
 
 ---
 
