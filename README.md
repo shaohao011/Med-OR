@@ -1,9 +1,9 @@
 <h1 align="center">Med-OR</h1>
 <p align="center">Curriculum Reinforcement Learning for Open-Ended Medical Visual Reasoning<br>Official implementation · ACM MM 2026</p>
 
-This repository provides the official implementation of **MedCCO**.
+This repository provides the official implementation of **Med-OR**.
 
-Paper: [arXiv](https://arxiv.org/abs/2505.19213)
+Paper: [ACM MM](https://dl.acm.org/doi/10.1145/3767308.3835993) · [arXiv](https://arxiv.org/abs/2505.19213)
 
 [Installation](#-installation) · [Datasets](#-datasets) · [Preprocessing](#-dataset-preprocessing) · [Training](#grpo-training-pipeline) · [Inference](#inference) · [Models](#our-models) · [Citation](#citation)
 
@@ -71,16 +71,16 @@ python eval_vllm_verl_models.py
 ```
 ## Our Models
 Model checkpoints will be released separately.
-- [MedCCO-7B](#)
-- [MedCCO-3B](#)
+- [Med-OR-7B](#)
+- [Med-OR-3B](#)
 
 ## Our Datasets
 Datasets and preprocessing artifacts will be released separately.
-- [MedCCO-TrainingDatasets](#)
+- [Med-OR-TrainingDatasets](#)
 
 ## Citation
 
-If you find **MedCCO** useful for your research, please cite our paper:
+If you find **Med-OR** useful for your research, please cite our paper:
 
 ```bibtex
 @inproceedings{rui2026med,
@@ -88,6 +88,6 @@ If you find **MedCCO** useful for your research, please cite our paper:
   author={Rui, Shaohao and Chen, Kaitao and Ma, Weijie and Wang, Xiaosong},
   booktitle={Proceedings of the 34th ACM International Conference on Multimedia},
   pages={8499--8508},
-  year={2026}
+    doi={10.1145/3767308.3835993}, year={2026}
 }
 ```
